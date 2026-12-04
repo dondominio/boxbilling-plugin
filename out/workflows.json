@@ -1,0 +1,29 @@
+{
+  "total_count": 2,
+  "workflows": [
+    {
+      "id": 441199225,
+      "node_id": "W_kwDOAoOnX84aTCp5",
+      "name": "Ops Inventory",
+      "path": ".github/workflows/ops_inventory.yml",
+      "state": "active",
+      "created_at": "2026-12-04T17:39:22.000Z",
+      "updated_at": "2026-12-04T17:39:22.000Z",
+      "url": "https://api.github.com/repos/dondominio/boxbilling-plugin/actions/workflows/441199225",
+      "html_url": "https://github.com/dondominio/boxbilling-plugin/blob/master/.github/workflows/ops_inventory.yml",
+      "badge_url": "https://github.com/dondominio/boxbilling-plugin/workflows/Ops%20Inventory/badge.svg"
+    },
+    {
+      "id": 441188805,
+      "node_id": "W_kwDOAoOnX84aTAHF",
+      "name": "Scan Check",
+      "path": ".github/workflows/scan.yml",
+      "state": "active",
+      "created_at": "2026-12-04T17:29:41.000Z",
+      "updated_at": "2026-12-04T17:29:41.000Z",
+      "url": "https://api.github.com/repos/dondominio/boxbilling-plugin/actions/workflows/441188805",
+      "html_url": "https://github.com/dondominio/boxbilling-plugin/blob/master/.github/workflows/scan.yml",
+      "badge_url": "https://github.com/dondominio/boxbilling-plugin/workflows/Scan%20Check/badge.svg"
+    }
+  ]
+}
